@@ -1,0 +1,97 @@
+﻿Giforge 이용약관 / End User License Agreement
+
+Copyright (C) 2026 Romantissimo Inc. All rights reserved.
+
+────────────────────────────────────────
+한국어
+────────────────────────────────────────
+
+Giforge(이하 "소프트웨어")를 설치하거나 사용하면 아래 약관에 동의한 것으로 봅니다.
+
+1. 이용 허락
+   Romantissimo Inc.(이하 "회사")는 이용자에게 소프트웨어를 무료로 설치하고 사용할 수 있는 비독점적 권리를 줍니다.
+   개인적 용도와 업무·상업적 용도 모두 허락합니다.
+
+2. 결과물
+   이용자가 소프트웨어로 만든 GIF·영상·이미지 등 결과물과 거기에 쓴 이용자의 자료에 대한 권리는 이용자에게 있습니다.
+   회사는 결과물에 대해 어떤 권리도 주장하지 않습니다.
+
+3. 금지 사항
+   (1) 소프트웨어를 판매·대여하거나 유료로 제공하는 행위
+   (2) 공식 배포처(https://github.com/Romantissimo-o/Giforge) 외의 장소에 소프트웨어를 올려 재배포하는 행위.
+       공식 배포처로 연결하는 링크는 자유롭게 공유할 수 있습니다.
+   (3) 관련 법령이 허용하는 범위를 넘어 소프트웨어를 역설계·디컴파일·분해하거나 수정하는 행위
+   (4) 소프트웨어의 저작권 표시를 지우거나 바꾸는 행위
+
+4. 오픈소스 구성 요소
+   소프트웨어에는 오픈소스 구성 요소가 들어 있으며, 각 구성 요소에는 해당 라이선스가 이 약관보다 우선 적용됩니다.
+   목록과 라이선스 원문은 THIRD_PARTY_NOTICES.txt(공식 배포처에서 함께 제공)에 있습니다.
+
+5. 업데이트와 네트워크 이용
+   소프트웨어는 새 버전을 확인하기 위해 GitHub(github.com)에 접속합니다. 이 과정에서 GitHub의 개인정보 처리방침이 적용되며,
+   회사는 이용자의 개인정보나 사용 기록, 작업 파일을 수집하지 않습니다.
+
+6. 보증의 부인
+   소프트웨어는 "있는 그대로" 제공되며, 회사는 상품성, 특정 목적에의 적합성, 오류가 없음 등 어떠한 명시적·묵시적 보증도 하지 않습니다.
+
+7. 책임의 제한
+   관련 법령이 허용하는 최대 범위에서, 회사는 소프트웨어의 사용 또는 사용 불능으로 생긴 데이터 손실, 이익 손실,
+   간접적·부수적·특별·결과적 손해에 대해 책임지지 않습니다. 다만 회사의 고의 또는 중대한 과실로 인한 손해는 예외로 합니다.
+
+8. 종료
+   이용자가 이 약관을 위반하면 이용 허락은 자동으로 종료되며, 이용자는 소프트웨어를 삭제해야 합니다.
+
+9. 준거법
+   이 약관은 대한민국 법률에 따르며, 분쟁은 민사소송법에 따른 관할 법원에서 해결합니다.
+
+10. 변경
+   회사는 새 버전과 함께 이 약관을 바꿀 수 있으며, 바뀐 약관은 그 버전부터 적용됩니다.
+
+────────────────────────────────────────
+English
+────────────────────────────────────────
+
+By installing or using Giforge (the "Software"), you agree to the terms below.
+If the Korean and English versions differ, the Korean version prevails.
+
+1. License grant
+   Romantissimo Inc. (the "Company") grants you a free, non-exclusive right to install and use the Software
+   for personal and commercial purposes.
+
+2. Your output
+   You own the GIFs, videos, images and other output you make with the Software, along with the material you put into it.
+   The Company claims no rights to your output.
+
+3. Restrictions
+   You may not:
+   (1) sell, rent or otherwise provide the Software for a fee;
+   (2) redistribute the Software anywhere other than the official distribution page
+       (https://github.com/Romantissimo-o/Giforge). Sharing links to that page is welcome;
+   (3) reverse engineer, decompile, disassemble or modify the Software, except to the extent applicable law permits;
+   (4) remove or alter the Software's copyright notices.
+
+4. Open-source components
+   The Software includes open-source components. Each component's own license takes precedence over this agreement
+   for that component. See THIRD_PARTY_NOTICES.txt, available from the official distribution page.
+
+5. Updates and network use
+   The Software contacts GitHub (github.com) to check for new versions, which is subject to GitHub's privacy policy.
+   The Company does not collect your personal information, usage data or project files.
+
+6. No warranty
+   The Software is provided "as is", without warranty of any kind, express or implied, including merchantability,
+   fitness for a particular purpose and non-infringement.
+
+7. Limitation of liability
+   To the maximum extent permitted by law, the Company is not liable for any loss of data or profits, or any indirect,
+   incidental, special or consequential damages arising from the use of or inability to use the Software,
+   except for damages caused by the Company's willful misconduct or gross negligence.
+
+8. Termination
+   This license ends automatically if you breach this agreement, and you must then delete the Software.
+
+9. Governing law
+   This agreement is governed by the laws of the Republic of Korea.
+
+10. Changes
+   The Company may change this agreement with a new version of the Software; the changed terms apply from that version.
