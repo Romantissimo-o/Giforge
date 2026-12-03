@@ -32,6 +32,7 @@ MCP를 지원하는 AI 도구나 직접 짠 스크립트가 열려 있는 Giforg
 1. Giforge 오른쪽 위 **AI 연결**을 누릅니다. 이 PC에 설치된 AI 도구를 찾아, 하나면 바로 열고 여럿이면 고르게 합니다.
    고른 도구는 Giforge에 연결된 채로 열립니다(앞의 점이 초록색이 됩니다). 연결한 동안에만 이 PC 안에서 연결을 받습니다.
    지원: Claude Code, Claude 데스크톱, Cursor, VS Code, Windsurf, Codex CLI, Gemini CLI. 도구에 따라 처음 한 번 승인이나 다시 시작이 필요하면 패널에 안내가 나옵니다.
+   Claude Code, Cursor, VS Code, Codex CLI, Gemini CLI는 한 번 연결하면 다른 폴더에서 연 세션에서도 "Giforge에서 ○○ 해 줘"라고 하면 바로 편집합니다.
 2. 다른 도구를 쓰거나 직접 설정하려면 **AI 연결 → 직접 설정 (고급)**을 여십시오.
    - Claude Code에 전역 등록: `claude mcp add giforge --scope user -- "%LOCALAPPDATA%\Giforge\giforge-cli.exe" mcp`
    - 다른 도구: 터미널에서 `"%LOCALAPPDATA%\Giforge\giforge-cli.exe" setup`을 실행하면 도구별 설정(MCP)을 보여 줍니다.
