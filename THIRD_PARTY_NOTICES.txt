@@ -7,7 +7,7 @@ Giforge에는 아래 오픈소스 구성 요소가 들어 있으며, 각 구성 
 Source code of components under MPL-2.0 (e.g. mediabunny) is available, unmodified, from the URLs listed for them.
 MPL-2.0 구성 요소(mediabunny 등)는 수정하지 않고 사용했으며, 소스는 표기한 주소에서 받을 수 있습니다.
 
-Generated 2026-12-07 · 311 components
+Generated 2026-12-11 · 311 components
 
 ====================================================================================================
 Part 1. Components
