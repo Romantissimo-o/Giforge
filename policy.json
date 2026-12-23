@@ -1,0 +1,4 @@
+{
+  "policy": "{\"schema\":\"romantissimo.policy/1\",\"issued\":\"2026-12-23T03:12:37.893Z\",\"apps\":{\"giforge\":{\"min_version\":\"1.0.10\",\"message\":\"Giforge 1.0.9 이하 버전은 지원이 끝났습니다. 새 버전으로 업데이트한 뒤 계속 사용하십시오.\",\"url\":\"https://github.com/Romantissimo-o/Giforge/releases/latest\"}}}",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScTUvdnpmbFBHa3dyd0tyaWNTc2tGbkFHYjBEUEFtcDgrek9oMjV4M28wYVlob0lLSkxqbSt6WTlWcEVrS1FpdFlBTXA0eXV2VzhjZXd4Z2Y4b2lYSVZBS2xRL0lQeEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk1NTYwCWZpbGU6cG9saWN5LmlubmVyLmpzb24KcExRWWdEczI1eHpWanZrYVFDcmJGVHdQQnFmSHdud2R3cllxMXErZkpDOUJRZ2tiSU5ZaFk2TlVKc2Rra1FlTE82MFg2eHNIeU9ObjQybUNkQlBVQXc9PQo="
+}
